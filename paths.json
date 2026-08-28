@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/aishukla/luma-coworker/language-masters/en:/",
+    "/content/aishukla/luma-coworker/language-masters/en/:/en/",
+    "/content/aishukla/luma-coworker/configuration:/.helix/config.json",
+    "/content/aishukla/luma-coworker/metadata:/metadata.json",
+    "/content/aishukla/luma-coworker/redirects:/redirects.json",
+    "/content/aishukla/luma-coworker/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/aishukla/luma-coworker/",
+    "/content/dam/aishukla/luma-coworker/"
   ]
 }
